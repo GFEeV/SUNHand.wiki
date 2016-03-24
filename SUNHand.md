@@ -1,14 +1,3 @@
-# SUNHand
-
-## Files ##
-- [[XML|XML Files]]
-- [[Filter|Filter]]
-
-## Classes ##
-- [[Postman|Postman]]
-- [[Tab|Tab]]
-- [[Device|Device]]
-
 ## FAQ ##
   - **User**
     - [[Wofür ist SUNHand?|User#wofür-ist-sunhand]]
@@ -22,3 +11,12 @@
     - [[Ich möchte ein neues Device erstellen|Developer#ich-möchte-ein-neues-device-erstellen]]
     - [[Ich möchte ein neues Tool einführen|Developer#ich-möchte-ein-neues-tool-einführen]]
     - [[Wie kann ich etwas in die Queue hinzufügen?|Developer#wie-kann-ich-etwas-in-die-queue-hinzufügen]]
+
+## Files ##
+- [[XML|XML Files]]
+- [[Filter|Filter]]
+
+## Classes ##
+- [[Postman|Postman]]
+- [[Tab|Tab]]
+- [[Device|Device]]
