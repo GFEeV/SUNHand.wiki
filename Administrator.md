@@ -1,9 +1,13 @@
+### Wie kann ich ein bestehendes Device nutzen/verändern? ###
 Ein Device wird durch eine XML Datei im Verzeichnis **xml** definiert.
 Die Struktur ist im Detail vom Device selbst abhängig.  
 Jede XML Datei muss ein **Device** Objekt beinhalten, welches zwangsweise ein
 Attribut **Type** besitzt um das verwendete Device zu bestimmen.
 Jedes weitere Attribut und darin enthaltene Unterknoten sind Device spezifisch.
 
+***
+
+### Wie kann ich einen Filter erstellen/verändern? ###
 Filter werden unter **Tools -> Logging Monitor** [de]aktiviert und bearbeitet.
 - Der **Name** bestimmt den Filternamen
 - **Active** gibt den Aktivstatus an
