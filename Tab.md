@@ -1,5 +1,5 @@
 ## Methoden ##
-- **__init__(self, Device, Ui, Postman, parent = None)**
+- **\_\_init\_\_(self, Device, Ui, Postman, parent = None)**
   - **Device**
     - **Typ** Device _(Classes/deviceClass.py)_
     - **Beschreibung** Device des Tabs
